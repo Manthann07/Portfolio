@@ -59,7 +59,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.08, ease: EASE }}
-              className="mt-5 text-[1.85rem] font-bold leading-[1.08] tracking-[-0.045em] text-[#0C0C0C] xs:mt-6 xs:text-4xl sm:text-6xl lg:text-[66px]"
+              className="mt-5 text-[clamp(2rem,8.2vw,3rem)] font-bold leading-[1.04] tracking-[-0.045em] text-[#0C0C0C] xs:mt-6 xs:text-[clamp(2.2rem,8.2vw,3.2rem)] sm:text-6xl lg:text-[66px]"
             >
               I turn cloud
               <br />
@@ -121,11 +121,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
           >
             <div className="relative w-full pb-3 pr-3">
               {/* Back electric-blue offset hardware layer */}
-              <motion.div
-                animate={{ y: [0, -6, 0] }}
-                transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
-                className="relative"
-              >
+              <div className="relative">
                 <div
                   aria-hidden="true"
                   className="absolute -bottom-2.5 -right-2.5 inset-0 rounded-[28px] bg-[#007AFF] sm:-bottom-3 sm:-right-3 sm:rounded-[36px]"
@@ -158,7 +154,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
                     </div>
                   </div>
                 </div>
-              </motion.div>
+              </div>
             </div>
           </motion.div>
         </div>

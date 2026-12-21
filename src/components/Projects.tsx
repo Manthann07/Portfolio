@@ -83,8 +83,11 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
 
   const scrollRail = (dir: 'left' | 'right') => {
     if (!railRef.current) return;
+    const firstCard = railRef.current.firstElementChild as HTMLElement | null;
+    const gap = Number.parseFloat(getComputedStyle(railRef.current).columnGap) || 0;
+    const step = firstCard ? firstCard.offsetWidth + gap : railRef.current.clientWidth;
     railRef.current.scrollBy({
-      left: dir === 'right' ? 460 : -460,
+      left: dir === 'right' ? step : -step,
       behavior: 'smooth',
     });
   };
@@ -124,7 +127,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
         {/* Featured Large Rounded Showcase Rail */}
         <div
           ref={railRef}
-          className="touch-scroll mt-8 -mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 pb-4 xs:-mx-4 xs:gap-4 xs:px-4 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
+          className="touch-scroll mt-8 -mx-3 flex snap-x snap-mandatory gap-4 overflow-x-auto px-3 pb-4 xs:-mx-4 xs:px-4 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
         >
           {featuredProjects.map((project, idx) => {
             const theme = FEATURED_VISUALS[idx % FEATURED_VISUALS.length];
@@ -132,13 +135,13 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
             return (
               <motion.article
                 key={project.id}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.5, delay: idx * 0.06 }}
-                whileHover={{ y: -4 }}
+                transition={{ duration: 0.35, delay: idx * 0.03 }}
+                whileHover={{ y: -2 }}
                 onClick={() => onSelectProject(project)}
-                className={`group flex w-[calc(100%-1.5rem)] max-w-[300px] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-[24px] p-4 transition-shadow xs:w-[300px] xs:p-6 sm:w-[420px] sm:rounded-[28px] sm:p-8 ${theme.bg}`}
+                className={`group flex w-[calc(100vw-3rem)] max-w-[420px] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-[24px] p-4 transition-shadow xs:p-6 sm:w-[420px] sm:rounded-[28px] sm:p-8 ${theme.bg}`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
