@@ -127,7 +127,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
         {/* Featured Large Rounded Showcase Rail */}
         <div
           ref={railRef}
-          className="touch-scroll mt-8 -mx-3 flex snap-x snap-mandatory gap-4 overflow-x-auto px-3 pb-4 xs:-mx-4 xs:px-4 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
+          className="touch-scroll mt-8 -mx-3 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-4 xs:-mx-4 xs:px-5 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
         >
           {featuredProjects.map((project, idx) => {
             const theme = FEATURED_VISUALS[idx % FEATURED_VISUALS.length];
@@ -141,7 +141,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
                 transition={{ duration: 0.35, delay: idx * 0.03 }}
                 whileHover={{ y: -2 }}
                 onClick={() => onSelectProject(project)}
-                className={`group flex w-[calc(100vw-3rem)] max-w-[420px] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-[24px] p-4 transition-shadow xs:p-6 sm:w-[420px] sm:rounded-[28px] sm:p-8 ${theme.bg}`}
+                className={`group flex w-[calc(100vw-3rem)] max-w-[420px] shrink-0 snap-center cursor-pointer flex-col justify-between rounded-[24px] p-4 transition-shadow xs:p-6 sm:w-[420px] sm:snap-start sm:rounded-[28px] sm:p-8 ${theme.bg}`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">

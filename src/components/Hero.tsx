@@ -99,13 +99,13 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.3, ease: EASE }}
-              className="mt-7 flex w-full flex-col items-stretch gap-3 xs:mt-8 min-[360px]:flex-row min-[360px]:flex-wrap min-[360px]:items-center sm:mt-8"
+              className="mt-7 flex w-full flex-col items-stretch gap-3 xs:mt-8 min-[420px]:flex-row min-[420px]:flex-wrap min-[420px]:items-center sm:mt-8"
             >
               <PillButton
                 label="View Projects"
                 href="#projects"
                 variant="dark"
-                className="min-[360px]:w-auto"
+                className="min-[420px]:w-auto"
               />
               <PillButton
                 label="Download Resume"
@@ -113,7 +113,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
                 download={profile.resumeAvailable ? 'Manthan_Bhadaliya_Resume.pdf' : undefined}
                 onClick={handleResume}
                 variant="light"
-                className="min-[360px]:w-auto"
+                className="min-[420px]:w-auto"
               />
             </motion.div>
           </div>
