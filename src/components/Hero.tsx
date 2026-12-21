@@ -23,7 +23,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
   return (
     <section
       id="home"
-      className="relative overflow-hidden border-b border-[#E5E5EB] bg-white px-4 pb-16 pt-[max(3.5rem,env(safe-area-inset-top,0px))] xs:px-5 sm:px-6 sm:pb-24 sm:pt-20 lg:px-8"
+      className="relative overflow-hidden border-b border-[#E5E5EB] bg-white px-3 pb-12 pt-[max(2.75rem,env(safe-area-inset-top,0px))] xs:px-5 sm:px-6 sm:pb-24 sm:pt-20 lg:px-8"
     >
       {/* Subtle soft isometric tile grid backdrop */}
       <div
@@ -59,7 +59,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.08, ease: EASE }}
-              className="mt-5 text-[2.05rem] font-bold leading-[1.08] tracking-[-0.045em] text-[#0C0C0C] xs:mt-6 xs:text-4xl sm:text-6xl lg:text-[66px]"
+              className="mt-5 text-[1.85rem] font-bold leading-[1.08] tracking-[-0.045em] text-[#0C0C0C] xs:mt-6 xs:text-4xl sm:text-6xl lg:text-[66px]"
             >
               I turn cloud
               <br />
@@ -117,7 +117,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
             initial={{ opacity: 0, scale: 0.94, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.18, ease: EASE }}
-            className="mx-auto flex w-full min-w-0 max-w-[300px] justify-center xs:max-w-[320px] sm:max-w-[360px] lg:col-span-5 lg:mx-0 lg:max-w-none lg:justify-end"
+            className="mx-auto flex w-full min-w-0 max-w-[280px] justify-center xs:max-w-[320px] sm:max-w-[360px] lg:col-span-5 lg:mx-0 lg:max-w-none lg:justify-end"
           >
             <div className="relative w-full pb-3 pr-3">
               {/* Back electric-blue offset hardware layer */}

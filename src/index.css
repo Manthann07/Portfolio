@@ -133,3 +133,24 @@
     animation: none;
   }
 }
+
+/* Extra-small phones (320px–359px): keep every section readable and bounded */
+@media (max-width: 359px) {
+  body {
+    padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+  }
+
+  section {
+    scroll-margin-top: 8px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  .touch-scroll {
+    scroll-padding-inline: 12px;
+  }
+}

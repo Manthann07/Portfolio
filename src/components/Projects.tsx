@@ -90,13 +90,13 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
   };
 
   return (
-    <section id="projects" className="bg-white px-4 pb-16 pt-8 xs:px-5 sm:px-6 sm:pb-28 lg:px-8">
+    <section id="projects" className="bg-white px-3 pb-14 pt-8 xs:px-5 sm:px-6 sm:pb-28 lg:px-8">
       <div className="mx-auto max-w-6xl">
         {/* Header Row + Carousel Arrows */}
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <Eyebrow lead="Recent" bold="Projects" />
-            <h2 className="text-[1.85rem] font-bold leading-[1.12] tracking-[-0.035em] text-[#0C0C0C] xs:text-4xl sm:text-5xl">
+            <h2 className="text-[1.7rem] font-bold leading-[1.12] tracking-[-0.035em] text-[#0C0C0C] xs:text-4xl sm:text-5xl">
               I built these. Yes, really.
             </h2>
           </div>
@@ -124,7 +124,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
         {/* Featured Large Rounded Showcase Rail */}
         <div
           ref={railRef}
-          className="touch-scroll mt-8 -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
+          className="touch-scroll mt-8 -mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 pb-4 xs:-mx-4 xs:gap-4 xs:px-4 sm:mx-0 sm:mt-10 sm:gap-5 sm:px-0"
         >
           {featuredProjects.map((project, idx) => {
             const theme = FEATURED_VISUALS[idx % FEATURED_VISUALS.length];
@@ -138,7 +138,7 @@ export const Projects: React.FC<ProjectsProps> = ({ onSelectProject }) => {
                 transition={{ duration: 0.5, delay: idx * 0.06 }}
                 whileHover={{ y: -4 }}
                 onClick={() => onSelectProject(project)}
-                className={`group flex w-[min(300px,calc(100%-0.5rem))] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-[24px] p-5 transition-shadow xs:p-6 sm:w-[420px] sm:rounded-[28px] sm:p-8 ${theme.bg}`}
+                className={`group flex w-[calc(100%-1.5rem)] max-w-[300px] shrink-0 snap-start cursor-pointer flex-col justify-between rounded-[24px] p-4 transition-shadow xs:w-[300px] xs:p-6 sm:w-[420px] sm:rounded-[28px] sm:p-8 ${theme.bg}`}
               >
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">

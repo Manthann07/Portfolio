@@ -54,7 +54,7 @@ export const PillButton: React.FC<PillButtonProps> = ({
     </>
   );
 
-  const classes = `group inline-flex h-12 min-h-[48px] w-full max-w-full items-center justify-between gap-2 rounded-full p-1.5 transition-all duration-200 active:scale-[0.98] xs:w-auto ${styles.outer} ${className}`;
+  const classes = `group inline-flex h-12 min-h-[48px] w-full max-w-full items-center justify-between gap-2 rounded-full p-1.5 transition-all duration-200 active:scale-[0.98] sm:w-auto ${styles.outer} ${className}`;
 
   if (href) {
     return (

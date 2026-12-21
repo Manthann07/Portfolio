@@ -37,7 +37,7 @@ export const FloatingDock: React.FC = () => {
 
   return (
     <>
-      <div className="pointer-events-none fixed inset-x-0 bottom-[calc(10px+env(safe-area-inset-bottom,0px))] z-40 flex justify-center px-2.5">
+      <div className="pointer-events-none fixed inset-x-0 bottom-[calc(6px+env(safe-area-inset-bottom,0px))] z-40 flex justify-center px-2.5">
         <motion.nav
           initial={{ y: 40, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
@@ -52,7 +52,7 @@ export const FloatingDock: React.FC = () => {
                 <a
                   key={item.href}
                   href={item.href}
-                  className={`relative flex min-h-[44px] min-w-0 flex-1 items-center justify-center whitespace-nowrap rounded-full px-1.5 text-[11px] font-medium transition-colors xs:px-2.5 sm:min-h-0 sm:flex-none sm:px-3.5 sm:py-1.5 sm:text-xs ${
+                  className={`relative flex min-h-[44px] min-w-0 flex-1 items-center justify-center whitespace-nowrap rounded-full px-1 text-[10px] font-medium transition-colors xs:px-2.5 xs:text-[11px] sm:min-h-0 sm:flex-none sm:px-3.5 sm:py-1.5 sm:text-xs ${
                     isActive ? 'text-white' : 'text-white/65 hover:text-white'
                   }`}
                 >
