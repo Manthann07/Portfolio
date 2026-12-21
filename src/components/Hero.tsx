@@ -99,7 +99,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeInfo }) => {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.3, ease: EASE }}
-              className="mt-7 flex w-full flex-col items-stretch gap-3 xs:mt-8 xs:w-auto xs:flex-row xs:flex-wrap xs:items-center"
+              className="mt-7 flex w-full flex-col items-stretch gap-3 xs:mt-8 sm:mt-8 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center"
             >
               <PillButton label="View Projects" href="#projects" variant="dark" />
               <PillButton
